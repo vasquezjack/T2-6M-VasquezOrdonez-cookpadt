@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_inicio"
+        android:icon="@drawable/ic_home_black_24dp"
+        android:title="inicio" />
+
+    <item
+        android:id="@+id/Recetas"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title= "Crear" />
+
+    <item
+        android:id="@+id/navigation_perfil"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="Perfil" />
+
+    <item
+        android:id="@+id/navigation_buscar"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="Buscar" />
+
+    <item
+        android:id="@+id/navigation_Comprar"
+        android:icon="@drawable/ic_notifications_black_24dp"
+        android:title="Comprar" />
+
+</menu>
